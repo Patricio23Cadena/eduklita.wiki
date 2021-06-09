@@ -1,3 +1,3 @@
 body {
-background: #FF5733;
+background: RED;
 }
