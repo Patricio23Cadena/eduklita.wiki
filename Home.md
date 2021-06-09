@@ -1,13 +1,10 @@
 <!DOCTYPE html>
 <html>
+
 <head>
-  <style>
-      color{
-        background: red;
-      }
-    </style>
+ <link rel="stylesheet" href="estilos.css"/>
 </head>
-<body class="color">
+<body>
 <h1>Eduklita</h1>
 <h1> hola  </h1>
 
