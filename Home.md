@@ -1,12 +1,6 @@
-<!DOCTYPE html>
-<html>
-
-<head>
- <link rel="stylesheet" href="estilos.css"/>
-</head>
-<body>
-<h1>Eduklita</h1>
-<h1> hola  </h1>
-
-</body>
-</html>
+git clone https://github.com/ORG/REPO.wiki.git
+cd REPO.wiki
+rm Home.md
+git add .
+git commit -m "remove wiki homepage"
+git Push
